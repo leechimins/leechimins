@@ -1,7 +1,3 @@
-<div align="center">
-<img alt="banner_A" src="https://github.com/user-attachments/assets/51195d9a-5e31-419d-b6e5-f90c30bbd978" />
-</div>  
-
 ## 프론트엔드 개발자 👨‍💻
 - 🚀 컴퓨터학과 (2022~)
 - 📱 모바일 앱·웹 프론트엔드 개발
